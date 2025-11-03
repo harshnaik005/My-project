@@ -1,0 +1,104 @@
+/* Basic Reset */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header and Navigation */
+header {
+    background-color: #5d4037; /* Dark brown */
+    color: white;
+    padding: 1em 0;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Main Content and Sections */
+main, section {
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 1200px;
+}
+
+h2 {
+    text-align: center;
+    color: #5d4037;
+    margin-bottom: 30px;
+}
+
+/* Product Grid Layout */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    max-height: 200px; /* Constrain image height */
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.product-card h3 {
+    color: #8d6e63; /* Lighter brown */
+    margin: 10px 0;
+}
+
+.price {
+    display: block;
+    font-size: 1.2em;
+    color: #c62828; /* Red for emphasis */
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.add-to-cart {
+    background-color: #8d6e63;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: #5d4037;
+}
+
+/* Footer */
+footer {
+    background-color: #3e2723; /* Darker brown */
+    color: white;
+    text-align: center;
+    padding: 1em 0;
+    margin-top: 30px;
+}
